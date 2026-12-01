@@ -1636,6 +1636,49 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-plugin-healthcheck",
+      "title": {
+        "en": "Plugin healthcheck — what in this profile will break on the next DSH version",
+        "zh": "插件体检——这个 profile 里哪些插件会在下次 DSH 升级时挂"
+      },
+      "description": {
+        "en": "Scans the plugins installed in a DSH profile and answers four questions in one command: which ones declare an engines.dsh range that excludes the version you run, which cannot install at all (no dsh.bundle.patch, missing patch file, missing entry), which ship a TypeScript entry that rc.8+ refuses to strip inside node_modules, and which fall behind their npm release. Offline by default.",
+        "zh": "扫一个 DSH profile 里装着的插件，一条命令回答四个问题：谁声明的 engines.dsh 范围不包含你在跑的版本；谁根本装不上（没有 dsh.bundle.patch、patch 文件缺失、入口缺失）；谁把 TypeScript 入口直接发了出来（rc.8 起 Node 拒绝对 node_modules 做类型剥离）；谁落后于 npm 上的发布版本。默认不联网。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMwMDJmYTciLz48cGF0aCBkPSJNMTggMjBoMjh2NkgxOHpNMTggMzBoMjh2NkgxOHpNMTggNDBoMTh2NkgxOHoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtMjQgNDAgNiA2IDEyLTE0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+      "author": "zjukop3",
+      "homepage": "https://zjukop3.github.io/dsh-vertical-kit/dsh-plugin-healthcheck/",
+      "repository": {
+        "url": "https://github.com/zjukop3/dsh-vertical-kit"
+      },
+      "metadata": {
+        "category": "industry",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "bundle",
+          "dsh-plugin-healthcheck"
+        ],
+        "labels": [],
+        "sortKeys": {
+          "added": 1794312000
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796109053,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
     }
   ]
 }
